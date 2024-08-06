@@ -5,4 +5,4 @@ Welcome to the mini wiki!
 ###  it tells about Optimized Resource Allocation
 ## Software Requirements
 ### Frontend: HTML, CSS, JavaScript
-https://github.com/1NC22/mini.wiki.git
+
